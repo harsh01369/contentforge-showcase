@@ -6,6 +6,10 @@ Built in 8 days. Source code is private. This repo documents the architecture, t
 
 [Parent Project: Bhairav Aaradhyaa](https://github.com/harsh01369/bhairav-aaradhya-showcase) · [Live Site](https://bhairavaaradhyaa.com)
 
+![ContentForge](images/hero.png)
+
+![Architecture](images/architecture.png)
+
 ## Metrics
 
 | Metric | Value |
